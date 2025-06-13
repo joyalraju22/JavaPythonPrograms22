@@ -2,13 +2,13 @@
 #include<stdio.h>
 int main()
 {
-	int i,l=0;
+	int a,l=0;
 	char ch[100];
 	printf("enter the string :");
 	scanf("%s",ch);
-	for(i=0; ch[i]!='\0'; i++)
+	for(a=0; ch[a]!='\0'; a++)
 	{
-		if(ch[i]=='a'|| ch[i]=='e'|| ch[i]=='i'|| ch[i]=='o'|| ch[i]=='u')
+		if(ch[a]=='a'|| ch[a]=='e'|| ch[a]=='i'|| ch[a]=='o'|| ch[a]=='u')
 		{
 			l=l+1;
 		}
@@ -16,4 +16,3 @@ int main()
 	printf("no of characters = %d",l);
 	return 0;
 }
-
